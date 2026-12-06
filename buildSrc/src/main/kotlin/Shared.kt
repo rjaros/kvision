@@ -8,6 +8,7 @@ import org.gradle.jvm.toolchain.JavaLanguageVersion
 import org.gradle.plugins.signing.Sign
 import org.gradle.plugins.signing.SigningExtension
 import org.jetbrains.dokka.gradle.DokkaExtension
+import org.jetbrains.kotlin.gradle.ExperimentalJsTestDsl
 import org.jetbrains.kotlin.gradle.dsl.KotlinJvmProjectExtension
 import org.jetbrains.kotlin.gradle.dsl.KotlinMultiplatformExtension
 import java.net.URI
@@ -29,10 +30,10 @@ fun KotlinMultiplatformExtension.kotlinJsTargets() {
     js {
         useEsModules()
         browser {
-            testTask {
-                it.useKarma {
-                    useChromeHeadless()
-                }
+            @OptIn(ExperimentalJsTestDsl::class)
+            test {
+                it.headless.set(true)
+                it.chromium()
             }
         }
         compilerOptions {
