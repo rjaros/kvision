@@ -219,6 +219,9 @@ class MapsSpec : DomSpec {
 <div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);">
 <div class="leaflet-pane leaflet-tile-pane">
 <div class="leaflet-layer leaflet-zoom-animated " style="z-index: 1;">
+<div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 0; transform: translate3d(0px, 0px, 0px) scale(1);">
+<img referrerpolicy="strict-origin-when-cross-origin" alt="" src="" class="leaflet-tile" style="width: 256px; height: 256px; transform: translate(-33px, -201px);">
+</div>
 </div>
 </div>
 <div class="leaflet-pane leaflet-overlay-pane">
@@ -231,19 +234,19 @@ class MapsSpec : DomSpec {
 </div>
 <div class="leaflet-pane leaflet-popup-pane">
 </div>
-<div class="leaflet-proxy leaflet-zoom-animated" style="transform: translate3d(310204px, 165831px, 0px) scale(1024);">
+<div class="leaflet-proxy leaflet-zoom-animated" style="transform: translate3d(33px, -55px, 0px) scale(0.5);">
 </div>
 </div>
 <div class="leaflet-control-container">
 <div class="leaflet-top leaflet-left">
 <div class="leaflet-control-zoom leaflet-bar leaflet-control">
-<a class="leaflet-control-zoom-in" href="#" title="Zoom in" role="button" aria-label="Zoom in" aria-disabled="false">
+<a class="leaflet-control-zoom-in leaflet-disabled" href="#" title="Zoom in" role="button" aria-label="Zoom in" aria-disabled="true">
 <svg width="12" height="12" stroke="currentColor" stroke-width="2" aria-hidden="true">
 <path d="M0 6h12M6 0v12">
 </path>
 </svg>
 </a>
-<a class="leaflet-control-zoom-out" href="#" title="Zoom out" role="button" aria-label="Zoom out" aria-disabled="false">
+<a class="leaflet-control-zoom-out leaflet-disabled" href="#" title="Zoom out" role="button" aria-label="Zoom out" aria-disabled="true">
 <svg width="12" height="12" stroke="currentColor" stroke-width="2" aria-hidden="true">
 <path d="M0 6h12">
 </path>
@@ -255,64 +258,8 @@ class MapsSpec : DomSpec {
 </a>
 <fieldset class="leaflet-control-layers-list" aria-label="Layers" tabindex="-1">
 <div class="leaflet-control-layers-base">
-<label>
-<span>
-<input type="radio" class="leaflet-control-layers-selector" checked="" name="leaflet-base-layers_43" disabled="">
-<span>
-Empty
-</span>
-</span>
-</label>
-<label>
-<span>
-<input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_43">
-<span>
-Esri.WorldImagery
-</span>
-</span>
-</label>
-<label>
-<span>
-<input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_43">
-<span>
-Esri.WorldTopoMap
-</span>
-</span>
-</label>
-<label>
-<span>
-<input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_43">
-<span>
-OpenStreetMap
-</span>
-</span>
-</label>
-<label>
-<span>
-<input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_43">
-<span>
-MtbMap
-</span>
-</span>
-</label>
-<label>
-<span>
-<input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_43">
-<span>
-CartoDB.Voyager
-</span>
-</span>
-</label>
-<label>
-<span>
-<input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_43">
-<span>
-Hike &amp; Bike Map
-</span>
-</span>
-</label>
 </div>
-<div class="leaflet-control-layers-separator" style="display: none;">
+<div class="leaflet-control-layers-separator">
 </div>
 <div class="leaflet-control-layers-overlays">
 </div>
@@ -325,7 +272,7 @@ Hike &amp; Bike Map
 </div>
 <div class="leaflet-bottom leaflet-right">
 <div class="leaflet-control-attribution leaflet-control">
-<a target="_blank" href="https://leafletjs.com" title="A JavaScript library for interactive maps">
+<a target="_blank" href="https://leafletjs.com" lang="en" title="A JavaScript library for interactive maps">
 <svg aria-hidden="true" width="12" height="8" viewBox="0 0 12 8" class="leaflet-attribution-flag">
 <path fill="#4C7BE1" d="M0 0h12v4H0z">
 </path>
