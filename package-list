@@ -72,7 +72,6 @@ io.kvision.ktml
 module:kvision-maps
 io.kvision
 io.kvision.maps
-io.kvision.maps.externals.geojson
 io.kvision.maps.externals.leaflet
 io.kvision.maps.externals.leaflet.control
 io.kvision.maps.externals.leaflet.core
@@ -86,6 +85,7 @@ io.kvision.maps.externals.leaflet.layer.overlay
 io.kvision.maps.externals.leaflet.layer.tile
 io.kvision.maps.externals.leaflet.layer.vector
 io.kvision.maps.externals.leaflet.map
+io.kvision.maps.externals.leaflet.map.handler
 module:kvision-material
 io.kvision
 io.kvision.material
@@ -129,8 +129,10 @@ io.kvision.form.text
 module:kvision-routing-ballast
 io.kvision.routing
 module:kvision-routing-navigo
+io.kvision.navigo
 io.kvision.routing
 module:kvision-routing-navigo-ng
+io.kvision.navigo
 io.kvision.routing
 module:kvision-select-remote
 io.kvision.form.select

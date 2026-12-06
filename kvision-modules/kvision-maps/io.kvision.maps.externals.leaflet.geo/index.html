@@ -38,7 +38,7 @@
             </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
-        <div class="library-version" id="library-version">9.7.0
+        <div class="library-version" id="library-version">10.0.0
         </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
@@ -95,7 +95,7 @@
     <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
   </div>
   <div class="tabbedcontent">
-    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button></div>
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button><button class="section-tab" data-togglable="PROPERTY,EXTENSION_PROPERTY">Properties</button></div>
     <div class="tabs-section-body">
       <div data-togglable="TYPE">
         <h2 class="tableheader">Types</h2>
@@ -109,7 +109,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">external </span><span class="token keyword">class </span><a href="-coords/index.html">Coords</a> : <a href="../io.kvision.maps.externals.leaflet.geometry/-point/index.html">Point</a></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">interface </span><a href="-coords/index.html">Coords</a></div><div class="brief "><p class="paragraph">Coordinates of a tile: the tile's point plus its zoom level.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -124,7 +124,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">external </span><span class="token keyword">class </span><a href="-c-r-s/index.html">CRS</a></div><div class="brief "><p class="paragraph">Object that defines coordinate reference systems for projecting geographical points into pixel (screen) coordinates and back (and to coordinates in other units for <a href="../io.kvision.maps.externals.leaflet.layer.tile/-w-m-s/index.html">WMS</a> services).</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">interface </span><a href="-c-r-s/index.html">CRS</a></div><div class="brief "><p class="paragraph">Object that defines coordinate reference systems for projecting geographical points into pixel coordinates and back.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -139,7 +139,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">external </span><span class="token keyword">class </span><a href="-lat-lng/index.html">LatLng</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">latitude<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-number/index.html">Number</a><span class="token punctuation">, </span></span><span class="parameter ">longitude<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-number/index.html">Number</a><span class="token punctuation">, </span></span><span class="parameter ">altitude<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-number/index.html">Number</a><span class="token operator"> = </span>definedExternally</span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Represents a geographical point with a certain latitude and longitude.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">external </span><span class="token keyword">class </span><a href="-lat-lng/index.html">LatLng</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">latitude<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token punctuation">, </span></span><span class="parameter ">longitude<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token punctuation">, </span></span><span class="parameter ">altitude<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator"> = </span>definedExternally</span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Represents a geographical point with a certain latitude and longitude.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -169,7 +169,146 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">class </span><a href="-projection/index.html">Projection</a></div><div class="brief "><p class="paragraph">An object with methods for projecting geographical coordinates of the world onto a flat surface (and back).</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">interface </span><a href="-projection/index.html">Projection</a></div><div class="brief "><p class="paragraph">An object with methods for projecting geographical coordinates onto a flat surface and back.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="-1651541347%2FProperties%2F-1002496885" anchor-label="EarthCRS" id="-1651541347%2FProperties%2F-1002496885" data-filterable-set=":kvision-modules:kvision-maps/jsMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kvision-modules:kvision-maps/jsMain" data-filterable-set=":kvision-modules:kvision-maps/jsMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-earth-c-r-s.html"><span>Earth</span><wbr><span><span>CRS</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1651541347%2FProperties%2F-1002496885"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">val </span><a href="-earth-c-r-s.html">EarthCRS</a><span class="token operator">: </span><a href="-c-r-s/index.html">CRS</a></div><div class="brief "><p class="paragraph">Serves as the base for CRS that cover the earth.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2133611300%2FProperties%2F-1002496885" anchor-label="EPSG3395" id="-2133611300%2FProperties%2F-1002496885" data-filterable-set=":kvision-modules:kvision-maps/jsMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kvision-modules:kvision-maps/jsMain" data-filterable-set=":kvision-modules:kvision-maps/jsMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-e-p-s-g3395.html"><span><span>EPSG3395</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2133611300%2FProperties%2F-1002496885"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">val </span><a href="-e-p-s-g3395.html">EPSG3395</a><span class="token operator">: </span><a href="-c-r-s/index.html">CRS</a></div><div class="brief "><p class="paragraph">Rarely used by some commercial tile providers. Uses Elliptical Mercator projection.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1398224113%2FProperties%2F-1002496885" anchor-label="EPSG3857" id="1398224113%2FProperties%2F-1002496885" data-filterable-set=":kvision-modules:kvision-maps/jsMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kvision-modules:kvision-maps/jsMain" data-filterable-set=":kvision-modules:kvision-maps/jsMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-e-p-s-g3857.html"><span><span>EPSG3857</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1398224113%2FProperties%2F-1002496885"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">val </span><a href="-e-p-s-g3857.html">EPSG3857</a><span class="token operator">: </span><a href="-c-r-s/index.html">CRS</a></div><div class="brief "><p class="paragraph">The most common CRS for online maps. Uses Spherical Mercator projection.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="449146677%2FProperties%2F-1002496885" anchor-label="EPSG4326" id="449146677%2FProperties%2F-1002496885" data-filterable-set=":kvision-modules:kvision-maps/jsMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kvision-modules:kvision-maps/jsMain" data-filterable-set=":kvision-modules:kvision-maps/jsMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-e-p-s-g4326.html"><span><span>EPSG4326</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="449146677%2FProperties%2F-1002496885"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">val </span><a href="-e-p-s-g4326.html">EPSG4326</a><span class="token operator">: </span><a href="-c-r-s/index.html">CRS</a></div><div class="brief "><p class="paragraph">A common CRS among GIS enthusiasts. Uses simple equirectangular projection.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-743872298%2FProperties%2F-1002496885" anchor-label="EPSG900913" id="-743872298%2FProperties%2F-1002496885" data-filterable-set=":kvision-modules:kvision-maps/jsMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kvision-modules:kvision-maps/jsMain" data-filterable-set=":kvision-modules:kvision-maps/jsMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-e-p-s-g900913.html"><span><span>EPSG900913</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-743872298%2FProperties%2F-1002496885"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">val </span><a href="-e-p-s-g900913.html">EPSG900913</a><span class="token operator">: </span><a href="-c-r-s/index.html">CRS</a></div><div class="brief "><p class="paragraph">The same CRS as <a href="-e-p-s-g3857.html">EPSG3857</a>, with the legacy <code class="lang-kotlin">EPSG:900913</code> code.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="345424436%2FProperties%2F-1002496885" anchor-label="LonLatProjection" id="345424436%2FProperties%2F-1002496885" data-filterable-set=":kvision-modules:kvision-maps/jsMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kvision-modules:kvision-maps/jsMain" data-filterable-set=":kvision-modules:kvision-maps/jsMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-lon-lat-projection.html"><span>Lon</span><wbr><span>Lat</span><wbr><span><span>Projection</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="345424436%2FProperties%2F-1002496885"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">val </span><a href="-lon-lat-projection.html">LonLatProjection</a><span class="token operator">: </span><a href="-projection/index.html">Projection</a></div><div class="brief "><p class="paragraph">Equirectangular projection used by <a href="-e-p-s-g4326.html">EPSG4326</a> and <a href="-simple-c-r-s.html">SimpleCRS</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-18164855%2FProperties%2F-1002496885" anchor-label="MercatorProjection" id="-18164855%2FProperties%2F-1002496885" data-filterable-set=":kvision-modules:kvision-maps/jsMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kvision-modules:kvision-maps/jsMain" data-filterable-set=":kvision-modules:kvision-maps/jsMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-mercator-projection.html"><span>Mercator</span><wbr><span><span>Projection</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-18164855%2FProperties%2F-1002496885"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">val </span><a href="-mercator-projection.html">MercatorProjection</a><span class="token operator">: </span><a href="-projection/index.html">Projection</a></div><div class="brief "><p class="paragraph">Elliptical Mercator projection used by <a href="-e-p-s-g3395.html">EPSG3395</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1439343215%2FProperties%2F-1002496885" anchor-label="SimpleCRS" id="-1439343215%2FProperties%2F-1002496885" data-filterable-set=":kvision-modules:kvision-maps/jsMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kvision-modules:kvision-maps/jsMain" data-filterable-set=":kvision-modules:kvision-maps/jsMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-simple-c-r-s.html"><span>Simple</span><wbr><span><span>CRS</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1439343215%2FProperties%2F-1002496885"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">val </span><a href="-simple-c-r-s.html">SimpleCRS</a><span class="token operator">: </span><a href="-c-r-s/index.html">CRS</a></div><div class="brief "><p class="paragraph">A simple CRS that maps longitude and latitude into x and y directly.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-283575944%2FProperties%2F-1002496885" anchor-label="SphericalMercatorProjection" id="-283575944%2FProperties%2F-1002496885" data-filterable-set=":kvision-modules:kvision-maps/jsMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kvision-modules:kvision-maps/jsMain" data-filterable-set=":kvision-modules:kvision-maps/jsMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-spherical-mercator-projection.html"><span>Spherical</span><wbr><span>Mercator</span><wbr><span><span>Projection</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-283575944%2FProperties%2F-1002496885"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kvision-modules:kvision-maps/jsMain"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">val </span><a href="-spherical-mercator-projection.html">SphericalMercatorProjection</a><span class="token operator">: </span><a href="-projection/index.html">Projection</a></div><div class="brief "><p class="paragraph">Spherical Mercator projection used by <a href="-e-p-s-g3857.html">EPSG3857</a>.</p></div></div></div>
                 </div>
               </div>
             </div>
