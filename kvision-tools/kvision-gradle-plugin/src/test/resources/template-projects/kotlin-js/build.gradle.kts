@@ -36,7 +36,7 @@ kotlin {
         }
         binaries.executable()
         compilerOptions {
-            target.set("es2015")
+            target.set("es2020")
         }
     }
     sourceSets["jsMain"].dependencies {

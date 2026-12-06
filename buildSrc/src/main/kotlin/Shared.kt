@@ -36,7 +36,7 @@ fun KotlinMultiplatformExtension.kotlinJsTargets() {
             }
         }
         compilerOptions {
-            target.set("es2015")
+            target.set("es2020")
         }
     }
 }
