@@ -47,7 +47,6 @@ pace-progressbar = "1.0.10"
 printjs = "1.6.0"
 react = "^19.3.1"
 tailwindcss = "4.3.5"
-karma-junit-reporter = "2.0.1"
 navigo7 = "7.1.3"
 navigo8 = "8.11.1"
 

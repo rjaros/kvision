@@ -31,7 +31,6 @@ kotlin {
         }
         getByName("jsTest") {
             dependencies {
-                npmDev("karma-junit-reporter", libs.versions.karma.junit.reporter.get())
                 implementation(kotlin("test-js"))
                 implementation(project(":kvision-modules:kvision-testutils"))
             }

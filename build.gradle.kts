@@ -32,7 +32,6 @@ rootProject.plugins.withType<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnPlu
         resolution("split.js", libs.versions.splitjs.get())
         resolution("gettext.js", libs.versions.gettext.js.get())
         resolution("gettext-extract", libs.versions.gettext.extract.get())
-        resolution("karma-junit-reporter", libs.versions.karma.junit.reporter.get())
         resolution("@popperjs/core", libs.versions.popperjs.core.get())
         resolution("bootstrap", libs.versions.bootstrap.asProvider().get())
         resolution("bootstrap-icons", libs.versions.bootstrap.icons.get())
